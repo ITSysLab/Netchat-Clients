@@ -2,15 +2,17 @@
 
 ## Android
 
-**[Скачать Netchat 0.1.7 для Android](https://github.com/ITSysLab/Netchat-Clients/raw/refs/heads/android-apk/Netchat-0.1.7.apk)** · [Зеркало на сервере Netchat](https://chat.fixlan.ru/autumn/attachments/_ANIG9S7t9rIWBHBMG4S1Lp0yA5VAtg4haY6iyxzLL/original)
+**[Скачать Netchat 0.1.8 для Android](https://github.com/ITSysLab/Netchat-Clients/raw/refs/heads/android-apk/Netchat-0.1.8.apk)** · [Зеркало на сервере Netchat](https://chat.fixlan.ru/autumn/attachments/8tWuaYGJazUjyen2IeFu0HTIL_2MdmPWPvAnwoA3q-/original)
 
 Тестовая версия для Android 8 и новее. Открой APK на телефоне. Если Netchat уже установлен, выбери «Обновить».
+
+После входа открываются «Мои группы». Нажми «Найти группу», выбери звезду рядом с названием и нажми «Подписаться». Во вкладке «Сообщения» открываются личные переписки. Кнопка с домиком возвращает к подпискам.
 
 Нажми на кружки рядом с названием netchat вверху слева, чтобы открыть список друзей, добавить друга или посмотреть заявки.
 
 Экран остаётся включённым, пока открыт Netchat. После сворачивания или блокировки экрана Netchat продолжает работать. Для разговора подключись к голосовому каналу, включи его микрофон и удерживай центральную кнопку PTT, пока говоришь. Когда отпустишь кнопку, свернёшь приложение или заблокируешь экран, передача голоса прекратится. Вернуться в чат можно через уведомление. Чтобы отключиться, нажми «Выключить Netchat» в уведомлении или меню приложения.
 
-SHA-256 файла `Netchat-0.1.7.apk` — `4c517f8a3efbc7ad48dc531d33905abb51627710fc71e365e28cd6826b6ec015`.
+SHA-256 файла `Netchat-0.1.8.apk` — `13b0e25462735307a14cd92c09e836c27fbea2e14429f31762d33e5bb80a123a`.
 
 ## Другие платформы
 
